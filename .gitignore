@@ -1,0 +1,41 @@
+# Secrets / credentials (never commit)
+SECRETS.local.md
+**/CREDENTIALS.txt
+**/CREDENTIALS.*.txt
+credentials.local.*
+secrets/
+.env
+.env.*
+!.env.example
+
+# Keep the template tracked
+!SECRETS.local.example.md
+
+# Backups (local + pulled archives)
+backups/
+/root-backups/
+*.tar.gz
+amnezia_20*/
+
+# Client VPN configs / keys / certs
+*.conf
+!**/nginx*.conf.example
+*.key
+*.pem
+*.crt
+*.vpn
+*.psk
+*-client.txt
+xray*.txt
+
+# Panel deploy keys if copied into project
+panel_deploy_ed25519
+panel_deploy_ed25519.pub
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
